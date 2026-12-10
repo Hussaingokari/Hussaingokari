@@ -45,9 +45,9 @@ status:      ● online (system active)
 $ cat /var/log/experience.log
 ```
 
-| ROLE | COMPANY | PERIOD |
+| ROLE | STACK | PERIOD |
 |:---|:---|:---|
-| Java Full-Stack Developer | SAITEJA INFOTECH PVT LTD | Jan 2026 - Present |
+| Java Full-Stack Developer | Spring Boot · MySQL · Next.js | Jan 2026 - Present |
 
 ```bash
 $ systemctl list-units --type=service --state=running
@@ -100,12 +100,6 @@ $ git log --oneline --graph -5 && github-activity --last=1y
 <img src="https://github-profile-trophy.vercel.app/?username=Hussaingokari&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" />
 
 </div>
-
-```bash
-$ tail -f /var/log/contributions.log
-```
-
-<img src="https://raw.githubusercontent.com/Hussaingokari/Hussaingokari/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="100%" />
 
 ```bash
 $ uptime && exit
