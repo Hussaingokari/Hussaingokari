@@ -48,7 +48,7 @@ $ cat /var/log/experience.log
 | ROLE | STACK | PERIOD |
 |:---|:---|:---|
 | **DevOps Engineer** | CI/CD · Docker · AWS · Linux · GitHub Actions | Nov 2026 - Present |
-| Java Full-Stack Developer | Spring Boot · MySQL · Next.js | Jan 2026 - Oct 2026 |
+| Java Full-Stack Developer |Java . Spring Boot · MySQL · Next.js | Jan 2026 - Oct 2026 |
 
 ```bash
 $ systemctl list-units --type=service --state=running
