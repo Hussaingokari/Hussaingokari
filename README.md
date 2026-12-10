@@ -1,11 +1,15 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=C6F000&center=true&vCenter=true&width=800&lines=hussain@devops:~$+whoami;DevOps+Engineer;Java+Full-Stack+Developer;CI%2FCD+%2F%2F+Docker+%2F%2F+Cloud+Infra" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=C6F000&center=true&vCenter=true&width=800&lines=hussain@devops:~$+whoami;DevOps+Engineer;Java+Full-Stack+Developer;CI%2FCD+%2F%2F+Docker+%2F%2F+Cloud+Infra" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=2DA44E&center=true&vCenter=true&width=800&lines=hussain@devops:~$+whoami;DevOps+Engineer;Java+Full-Stack+Developer;CI%2FCD+%2F%2F+Docker+%2F%2F+Cloud+Infra" />
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=2DA44E&center=true&vCenter=true&width=800&lines=hussain@devops:~$+whoami;DevOps+Engineer;Java+Full-Stack+Developer;CI%2FCD+%2F%2F+Docker+%2F%2F+Cloud+Infra" />
+</picture>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Hussaingokari&label=PROFILE+VIEWS&color=c6f000&style=flat-square&labelColor=555)
-![Followers](https://img.shields.io/github/followers/Hussaingokari?label=FOLLOWERS&color=c6f000&style=flat-square&labelColor=111)
+![Profile Views](https://komarev.com/ghpvc/?username=Hussaingokari&label=PROFILE+VIEWS&color=2DA44E&style=flat-square&labelColor=555)
+![Followers](https://img.shields.io/github/followers/Hussaingokari?label=FOLLOWERS&color=2DA44E&style=flat-square&labelColor=111)
 
 </div>
 
@@ -36,7 +40,7 @@ status:      ● online (system active)
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-HUSSAINGOKARI-181717?style=for-the-badge&logo=github&logoColor=c6f000)](https://github.com/Hussaingokari)
+[![GitHub](https://img.shields.io/badge/GITHUB-HUSSAINGOKARI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hussaingokari)
 [![Email](https://img.shields.io/badge/EMAIL-HUSSAIN98855-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussain98855@gmail.com)
 
 </div>
@@ -89,7 +93,11 @@ $ git log --oneline --graph -5 && github-activity --last=1y
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/c6f000/Hussaingokari" alt="Activity Graph" width="90%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hussaingokari/Hussaingokari/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hussaingokari/Hussaingokari/output/github-snake.svg" />
+  <img alt="Activity Graph" src="https://raw.githubusercontent.com/Hussaingokari/Hussaingokari/output/github-snake.svg" width="100%" />
+</picture>
 
 <br/><br/>
 
