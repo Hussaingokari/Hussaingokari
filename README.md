@@ -89,6 +89,10 @@ $ git log --oneline --graph -5 && github-activity --last=1y
 
 <div align="center">
 
+<img src="https://ghchart.rshah.org/c6f000/Hussaingokari" alt="Activity Graph" width="90%" />
+
+<br/><br/>
+
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Hussaingokari&theme=dark&hide_border=true&background=000000&ring=c6f000&fire=c6f000&currStreakLabel=c6f000" />
 
 </div>
