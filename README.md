@@ -27,7 +27,7 @@
 # cat /etc/hussain/profile.conf
 name:        Hussain
 role:        DevOps Engineer · Java Full-Stack Developer
-experience:  Java Full-Stack Developer (Spring Boot + Next.js) · now moving into DevOps
+experience:  DevOps Engineer (CI/CD · Docker · AWS) · previously Java Full-Stack Developer
 focus:       CI/CD pipelines, containerization, cloud deployment, automation
 status:      ● online (system active)
 ```
@@ -47,8 +47,8 @@ $ cat /var/log/experience.log
 
 | ROLE | STACK | PERIOD |
 |:---|:---|:---|
-| **DevOps Engineer** | CI/CD · Docker · AWS · Linux · GitHub Actions | Nov 2026 - Present |
-| Java Full-Stack Developer |Java . Spring Boot · MySQL · Next.js | Jan 2026 - Oct 2026 |
+| **DevOps Engineer** | CI/CD · Docker · AWS · Linux · GitHub Actions | Dec 2026 - Present |
+| Java Full-Stack Developer | Spring Boot · MySQL · Next.js | Jan 2026 - Dec 2026 |
 
 ```bash
 $ systemctl list-units --type=service --state=running
@@ -89,16 +89,7 @@ $ git log --oneline --graph -5 && github-activity --last=1y
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hussaingokari&bg_color=0d1117&color=c6f000&line=c6f000&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
-
-<br/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Hussaingokari&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=c6f000&icon_color=c6f000&text_color=ffffff" />
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Hussaingokari&theme=dark&hide_border=true&background=000000&ring=c6f000&fire=c6f000&currStreakLabel=c6f000" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hussaingokari&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=c6f000&text_color=ffffff" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Hussaingokari&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" />
 
 </div>
 
